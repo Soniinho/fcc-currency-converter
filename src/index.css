@@ -1,0 +1,46 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f0f2f5;
+}
+
+.currency-converter-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  font-family: Arial, sans-serif;
+}
+
+.currency-converter-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.currency-converter-container input,
+.currency-converter-container select {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0 16px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.currency-converter-container label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.currency-converter-container h3 {
+  text-align: center;
+  margin-top: 20px;
+  color: #333;
+}
